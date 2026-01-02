@@ -1,0 +1,11 @@
+li{
+    list-style: none;
+    text-align: left;
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}

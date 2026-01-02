@@ -1,0 +1,14 @@
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    width: 50%;
+    height: 50px;
+    margin-bottom: 30px;
+}
+
+button{
+    width: 120px;
+}
